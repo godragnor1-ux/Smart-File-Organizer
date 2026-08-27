@@ -1,22 +1,29 @@
+# Node & Build Outputs
+node_modules
+dist
+dist-ssr
+backend/target
+bin/
+*.local
+
+# Catalog & Output Files
+computer_files_catalog.txt
+computer_files_catalog.json
+my_computer_files_catalog.txt
+
 # Logs
 logs
 *.log
 npm-debug.log*
 yarn-debug.log*
-yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
+# OS and IDE Files
+.DS_Store
 .vscode/*
 !.vscode/extensions.json
 .idea
-.DS_Store
 *.suo
 *.ntvs*
 *.njsproj
